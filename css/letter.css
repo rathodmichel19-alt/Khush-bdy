@@ -1,0 +1,346 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    background:#0b0820;
+
+}
+
+/* ==========================
+   LETTER PAGE
+========================== */
+
+.letter-page{
+
+    position:relative;
+
+    width:100%;
+
+    min-height:100svh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+    background:
+    radial-gradient(circle at center,#2b174d 0%,#140d2f 50%,#090617 100%);
+
+    overflow-x:hidden;
+
+}
+
+/* ==========================
+   STARS
+========================== */
+
+.stars{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+    radial-gradient(white 1px,transparent 1px);
+
+    background-size:70px 70px;
+
+    opacity:.25;
+
+    animation:moveStars 25s linear infinite;
+
+}
+
+@keyframes moveStars{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-70px);
+
+}
+
+}
+
+/* ==========================
+   LETTER CARD
+========================== */
+
+.letter-card{
+
+    position:relative;
+
+    width:min(850px,92%);
+
+    max-height:90svh;
+
+    overflow-y:auto;
+
+    scrollbar-width:none;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:30px;
+
+    padding:clamp(25px,5vw,55px);
+
+    text-align:center;
+
+    color:white;
+
+    z-index:2;
+
+    box-shadow:
+    0 0 50px rgba(255,105,180,.18);
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.letter-card::-webkit-scrollbar{
+
+display:none;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================
+   HEADINGS
+========================== */
+
+.letter-card h1{
+
+    font-family:'Fredoka',sans-serif;
+
+    font-size:clamp(2rem,5vw,3.5rem);
+
+    color:#ffd4ec;
+
+    margin-bottom:15px;
+
+    text-shadow:
+    0 0 20px #ff74c3;
+
+}
+
+.letter-card h2{
+
+    font-size:clamp(1.5rem,4vw,2.3rem);
+
+    margin-bottom:35px;
+
+    color:white;
+
+}
+
+/* ==========================
+   PARAGRAPHS
+========================== */
+
+.letter-card p{
+
+    font-size:clamp(1rem,2vw,1.2rem);
+
+    line-height:1.9;
+
+    color:#f2f2f2;
+
+    margin-bottom:22px;
+
+}
+
+/* ==========================
+   ENDING
+========================== */
+
+.ending{
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+    color:#ffd4ec;
+
+}
+
+.ending span{
+
+    display:block;
+
+    margin-top:15px;
+
+    font-size:1.7rem;
+
+    color:#ff8dc8;
+
+    text-shadow:
+    0 0 15px #ff5cab;
+
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+#nextBtn{
+
+    width:min(300px,90%);
+
+    margin-top:40px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:
+    linear-gradient(
+    90deg,
+    #ff73b7,
+    #ff4ea2);
+
+    box-shadow:
+    0 0 25px rgba(255,90,170,.45);
+
+    transition:.35s;
+
+}
+
+#nextBtn:hover{
+
+    transform:
+    translateY(-5px)
+    scale(1.05);
+
+    box-shadow:
+    0 0 20px #ff59aa,
+    0 0 50px #ff59aa;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+.letter-page{
+
+padding:20px;
+
+}
+
+.letter-card{
+
+width:100%;
+
+padding:25px 20px;
+
+border-radius:20px;
+
+max-height:none;
+
+}
+
+.letter-card h1{
+
+font-size:2rem;
+
+}
+
+.letter-card h2{
+
+font-size:1.4rem;
+
+margin-bottom:20px;
+
+}
+
+.letter-card p{
+
+font-size:1rem;
+
+line-height:1.8;
+
+margin-bottom:18px;
+
+}
+
+.ending{
+
+margin-top:15px;
+
+}
+
+.ending span{
+
+font-size:1.3rem;
+
+}
+
+#nextBtn{
+
+width:100%;
+
+max-width:260px;
+
+padding:15px;
+
+font-size:17px;
+
+}
+
+}

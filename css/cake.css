@@ -1,0 +1,687 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#090617;
+
+    overflow:hidden;
+
+}
+
+/* ==========================
+   PAGE
+========================== */
+
+.cake-page{
+
+    position:relative;
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    padding:40px 20px;
+
+    background:
+    radial-gradient(circle at center,#2b174d 0%,#140d2f 45%,#090617 100%);
+
+}
+
+/* ==========================
+   STARS
+========================== */
+
+.stars{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+        radial-gradient(white 1px,transparent 1px);
+
+    background-size:70px 70px;
+
+    opacity:.25;
+
+    animation:starsMove 25s linear infinite;
+
+    pointer-events:none;
+
+}
+
+@keyframes starsMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-70px);
+
+    }
+
+}
+
+/* ==========================
+   SPARKLES
+========================== */
+
+.sparkles{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+.sparkles::before,
+.sparkles::after{
+
+    content:"✨";
+
+    position:absolute;
+
+    font-size:28px;
+
+    animation:sparkle 8s linear infinite;
+
+}
+
+.sparkles::before{
+
+    left:18%;
+
+    bottom:-50px;
+
+}
+
+.sparkles::after{
+
+    right:18%;
+
+    bottom:-100px;
+
+    animation-delay:4s;
+
+}
+
+@keyframes sparkle{
+
+0%{
+
+opacity:0;
+
+transform:translateY(0) rotate(0deg);
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+opacity:0;
+
+transform:translateY(-120vh) rotate(360deg);
+
+}
+
+}
+
+/* ==========================
+   TITLE
+========================== */
+
+h1{
+
+    position:relative;
+
+    z-index:20;
+
+    color:#fff;
+
+    font-size:clamp(2.3rem,5vw,4rem);
+
+    font-family:'Fredoka',sans-serif;
+
+    text-shadow:0 0 20px #ff77c8;
+
+}
+
+.subtitle{
+
+    position:relative;
+
+    z-index:20;
+
+    margin-top:10px;
+
+    margin-bottom:45px;
+
+    color:#ffd9ec;
+
+    font-size:1.1rem;
+
+}
+
+/* ==========================
+   CAKE CONTAINER
+========================== */
+
+.cake-container{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    z-index:20;
+
+}
+/* ==========================
+   CANDLES
+========================== */
+
+.candles{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-bottom:8px;
+
+    z-index:25;
+
+}
+
+.candle{
+
+    position:relative;
+
+    width:14px;
+
+    height:65px;
+
+    border-radius:8px;
+
+    background:
+    repeating-linear-gradient(
+        45deg,
+        #ff5c5c 0 6px,
+        #ffffff 6px 12px
+    );
+
+    box-shadow:
+    0 0 8px rgba(255,255,255,.5);
+
+}
+
+/* ==========================
+   FLAME
+========================== */
+
+.flame{
+
+    position:absolute;
+
+    left:50%;
+
+    top:-20px;
+
+    transform:translateX(-50%);
+
+    width:16px;
+
+    height:22px;
+
+    background:
+    radial-gradient(circle,#fff799 0%,#ffcc00 40%,orange 70%,red 100%);
+
+    border-radius:50% 50% 45% 45%;
+
+    box-shadow:
+    0 0 10px yellow,
+    0 0 25px orange,
+    0 0 45px red;
+
+    animation:flameMove .8s infinite alternate;
+
+}
+
+@keyframes flameMove{
+
+0%{
+
+transform:translateX(-50%) scale(1);
+
+}
+
+50%{
+
+transform:translateX(-50%) scale(1.15);
+
+}
+
+100%{
+
+transform:translateX(-50%) scale(.9);
+
+}
+
+}
+
+/* ==========================
+   CAKE
+========================== */
+
+.cake{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    filter:drop-shadow(0 20px 35px rgba(0,0,0,.35));
+
+}
+
+/* ==========================
+   COMMON LAYER
+========================== */
+
+.layer{
+
+    position:relative;
+
+    border-radius:20px;
+
+    border:4px solid #ffffff;
+
+    background:
+    linear-gradient(
+        180deg,
+        #fff7dd,
+        #ffe6b3
+    );
+
+    overflow:hidden;
+
+}
+
+/* ==========================
+   CHOCOLATE DRIP
+========================== */
+
+.layer::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:18px;
+
+    background:#7b3f00;
+
+}
+
+.layer::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:12px;
+
+    width:100%;
+
+    height:18px;
+
+    background:
+
+    radial-gradient(circle at 10% 0,#7b3f00 14px,transparent 15px),
+    radial-gradient(circle at 30% 0,#7b3f00 12px,transparent 13px),
+    radial-gradient(circle at 50% 0,#7b3f00 16px,transparent 17px),
+    radial-gradient(circle at 70% 0,#7b3f00 12px,transparent 13px),
+    radial-gradient(circle at 90% 0,#7b3f00 14px,transparent 15px);
+
+}
+
+/* ==========================
+   LAYERS
+========================== */
+
+.layer1{
+
+    width:320px;
+
+    height:80px;
+
+}
+
+.layer2{
+
+    width:250px;
+
+    height:70px;
+
+    margin-bottom:10px;
+
+}
+
+.layer3{
+
+    width:180px;
+
+    height:60px;
+
+    margin-bottom:10px;
+
+}
+
+/* ==========================
+   CREAM DOTS
+========================== */
+
+.layer1 span,
+.layer2 span,
+.layer3 span{
+
+    display:none;
+
+}
+/* ==========================
+   CAKE ANIMATION
+========================== */
+
+.cake{
+
+    animation:cakeFloat 3.5s ease-in-out infinite;
+
+}
+
+@keyframes cakeFloat{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+button{
+
+    position:relative;
+
+    z-index:100;
+
+    width:min(320px,90%);
+
+    margin-top:30px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#3d2600;
+
+    background:linear-gradient(
+        90deg,
+        #ffd54f,
+        #ffb300
+    );
+
+    box-shadow:
+        0 10px 25px rgba(255,193,7,.35);
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    background:linear-gradient(
+        90deg,
+        #ffe082,
+        #ffc107
+    );
+
+    box-shadow:
+        0 0 20px #ffd54f,
+        0 0 45px #ffca28;
+
+}
+
+/* ==========================
+   HIDDEN BUTTONS
+========================== */
+
+
+
+/* ==========================
+   GLOW
+========================== */
+
+.cake-container::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:420px;
+
+    height:120px;
+
+    bottom:-35px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    background:radial-gradient(
+        rgba(255,182,193,.45),
+        transparent 70%
+    );
+
+    filter:blur(30px);
+
+    z-index:-1;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+.cake-page{
+
+padding:30px 15px;
+
+}
+
+.subtitle{
+
+font-size:1rem;
+
+text-align:center;
+
+margin-bottom:30px;
+
+}
+
+.layer1{
+
+width:240px;
+
+height:65px;
+
+}
+
+.layer2{
+
+width:190px;
+
+height:55px;
+
+}
+
+.layer3{
+
+width:140px;
+
+height:45px;
+
+}
+
+.candles{
+
+gap:12px;
+
+}
+
+.candle{
+
+width:10px;
+
+height:48px;
+
+}
+
+.flame{
+
+width:12px;
+
+height:16px;
+
+top:-15px;
+
+}
+
+button{
+
+width:100%;
+
+max-width:260px;
+
+padding:15px;
+
+font-size:17px;
+
+}
+
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media(max-width:480px){
+
+h1{
+
+font-size:2rem;
+
+}
+
+.subtitle{
+
+font-size:.9rem;
+
+}
+
+.layer1{
+
+width:210px;
+
+height:58px;
+
+}
+
+.layer2{
+
+width:165px;
+
+height:48px;
+
+}
+
+.layer3{
+
+width:120px;
+
+height:40px;
+
+}
+
+button{
+
+max-width:220px;
+
+font-size:16px;
+
+}
+
+}

@@ -1,0 +1,123 @@
+/* ==========================
+   GIFT POPUP
+==========================*/
+
+.gift-popup{
+
+position:fixed;
+
+inset:0;
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+background:rgba(8,5,20,.82);
+
+backdrop-filter:blur(8px);
+
+z-index:99999;
+
+animation:fadeIn .6s;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+.gift-content{
+
+text-align:center;
+
+}
+
+.gift-content h2{
+
+font-size:42px;
+
+color:white;
+
+margin-bottom:10px;
+
+}
+
+.gift-content p{
+
+color:#ffd4ea;
+
+font-size:20px;
+
+margin-bottom:35px;
+
+}
+
+.gift-box{
+
+width:260px;
+
+cursor:pointer;
+
+animation:giftFloat 2.5s ease-in-out infinite;
+
+transition:.4s;
+
+filter:drop-shadow(0 0 35px #ff67c0);
+
+}
+
+.gift-box:hover{
+
+transform:scale(1.08);
+
+}
+
+@keyframes giftFloat{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+
+.openGift{
+
+animation:shake .7s infinite;
+
+}
+
+@keyframes shake{
+
+0%{transform:rotate(0deg);}
+
+25%{transform:rotate(4deg);}
+
+50%{transform:rotate(-4deg);}
+
+75%{transform:rotate(3deg);}
+
+100%{transform:rotate(0deg);}
+
+}

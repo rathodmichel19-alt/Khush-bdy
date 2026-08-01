@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Cake 🎂</title>
+
+    <link rel="stylesheet" href="css/cake.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+    <video
+    id="birthdaySong"
+    preload="auto"
+    playsinline
+    style="position:fixed;left:-9999px;width:1px;height:1px;opacity:0;">
+
+    <source src="music/birthday.mp4" type="video/mp4">
+
+</video>
+
+<div class="cake-page">
+
+    <div class="stars"></div>
+
+    <div class="sparkles"></div>
+
+    <h1>🎂 Happy Birthday 🎂</h1>
+
+    <p class="subtitle">
+
+        Make a wish and blow the candles ✨
+
+    </p>
+
+    <!-- Cake -->
+
+    <div class="cake-container">
+
+        <!-- Candles -->
+
+        <div class="candles">
+
+            <div class="candle">
+                <span class="flame"></span>
+            </div>
+
+            <div class="candle">
+                <span class="flame"></span>
+            </div>
+
+            <div class="candle">
+                <span class="flame"></span>
+            </div>
+
+            <div class="candle">
+                <span class="flame"></span>
+            </div>
+
+            <div class="candle">
+                <span class="flame"></span>
+            </div>
+
+        </div>
+
+        <!-- Cake -->
+
+        <div class="cake">
+
+            <div class="layer layer3"></div>
+
+            <div class="layer layer2"></div>
+
+            <div class="layer layer1"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <button id="blowBtn">
+
+        💨 Blow The Candles
+
+    </button>
+
+    <button id="cutBtn" style="display:none;">
+
+        🍰 Cut The Cake
+
+    </button>
+
+    <button id="nextBtn" style="display:none;">
+
+        🎈 Continue
+
+    </button>
+
+</div>
+
+<script src="js/cake.js"></script>
+
+</body>
+
+</html>
