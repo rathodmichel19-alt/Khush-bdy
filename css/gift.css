@@ -14,6 +14,10 @@ justify-content:center;
 
 align-items:center;
 
+padding:20px;
+
+overflow:auto;
+
 background:rgba(8,5,20,.82);
 
 backdrop-filter:blur(8px);
@@ -44,6 +48,12 @@ opacity:1;
 
 text-align:center;
 
+width:100%;
+
+max-width:500px;
+
+margin:auto;
+
 }
 
 .gift-content h2{
@@ -68,7 +78,7 @@ margin-bottom:35px;
 
 .gift-box{
 
-width:260px;
+width:min(260px,80%);
 
 cursor:pointer;
 
@@ -119,5 +129,52 @@ animation:shake .7s infinite;
 75%{transform:rotate(3deg);}
 
 100%{transform:rotate(0deg);}
+
+}
+@media(max-width:768px){
+
+.gift-content h2{
+
+font-size:32px;
+
+}
+
+.gift-content p{
+
+font-size:18px;
+
+padding:0 10px;
+
+}
+
+.gift-box{
+
+width:200px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.gift-content h2{
+
+font-size:26px;
+
+}
+
+.gift-content p{
+
+font-size:16px;
+
+padding:0 15px;
+
+}
+
+.gift-box{
+
+width:170px;
+
+}
 
 }
